@@ -1,0 +1,161 @@
+ /* === Calm Space Theme Colors === */
+    :root {
+      --primary: #5ca0a5;
+      --secondary: #a9d6d3;
+      --accent: #f1faf9;
+      --text-dark: #2e3b3b;
+      --text-muted: #5a6c6c;
+      --card-bg: #ffffff;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #e8f9f6, #f8fbfb 70%);
+      font-family: "Nunito", "Segoe UI", sans-serif;
+      color: var(--text-dark);
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Gentle stars background */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image: radial-gradient(#c8e8e6 1px, transparent 1px);
+      background-size: 30px 30px;
+      opacity: 0.3;
+      z-index: -1;
+    }
+
+    .container {
+      max-width: 960px;
+      background-color: var(--card-bg);
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      padding: 60px 50px;
+    }
+
+    h4 {
+      font-weight: 700;
+      text-align: center;
+      color: var(--primary);
+      margin-bottom: 30px;
+      position: relative;
+    }
+
+    .rocket {
+      position: absolute;
+      right: 20px;
+      top: -40px;
+      width: 60px;
+      animation: floatRocket 6s ease-in-out infinite;
+    }
+
+    @keyframes floatRocket {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-8px);
+      }
+    }
+
+    p.fw-bold.text-primary {
+      font-size: 1.2rem;
+      color: var(--primary) !important;
+      border-left: 4px solid var(--secondary);
+      padding-left: 10px;
+    }
+
+    ol {
+      background-color: var(--accent);
+      border-radius: 10px;
+      padding: 20px 25px;
+      box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.05);
+    }
+
+    ol li {
+      margin-bottom: 10px;
+      color: var(--text-muted);
+    }
+
+    .alert {
+      background-color: #f5fdfc;
+      border-left: 5px solid var(--primary);
+      color: var(--text-dark);
+      border-radius: 10px;
+    }
+
+    .card-header {
+      background: var(--primary);
+      color: #fff;
+      font-weight: 600;
+      text-align: center;
+      border-radius: 8px 8px 0 0;
+    }
+
+    #list1,
+    #list2 {
+      min-height: 360px;
+      background-color: var(--accent);
+      border-radius: 10px;
+      padding: 10px;
+      transition: all 0.3s ease-in-out;
+      border: 1px solid #d9eceb;
+    }
+
+    #list1.dragover,
+    #list2.dragover {
+      background-color: #e0f3f2;
+      box-shadow: inset 0 0 10px rgba(92, 160, 165, 0.2);
+    }
+
+    .card {
+      border: none;
+      border-radius: 12px;
+      background-color: #fff;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+      transition: all 0.25s ease;
+      cursor: grab;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(92, 160, 165, 0.15);
+    }
+
+    .card:active {
+      cursor: grabbing;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), #6fb3b0);
+      border: none;
+      padding: 12px 45px;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      box-shadow: 0 6px 15px rgba(92, 160, 165, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #6fb3b0, #5ca0a5);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(92, 160, 165, 0.35);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-top: 50px;
+    }
+
+    footer strong {
+      color: var(--primary);
+    }

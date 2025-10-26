@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Re-order Paragraphs</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container my-5">
+    <h4>
+      Re-order Paragraphs — Apollo 11 Mission 🚀
+      <img src="https://cdn-icons-png.flaticon.com/512/3212/3212608.png" class="rocket" alt="Rocket" />
+    </h4>
+
+    <p class="fw-bold text-primary">
+      Question 1: Arrange the Apollo 11 mission events in correct order
+    </p>
+
+    <ol>
+      <li>Neil Armstrong was the first to step onto the moon, famously saying, “That's one small step for man, one giant
+        leap for mankind.”</li>
+      <li>The astronauts collected moon rocks and conducted experiments for over two hours.</li>
+      <li>On July 20, 1969, astronauts Neil Armstrong and Buzz Aldrin became the first humans to land on the moon as
+        part of NASA's Apollo 11 mission.</li>
+      <li>Their spacecraft, the Eagle, touched down on the lunar surface in an area called the Sea of Tranquility.</li>
+      <li>They returned safely to Earth, landing in the Pacific Ocean, where they were picked up by a waiting ship.</li>
+    </ol>
+
+    <p class="fw-bold text-success mt-3">Answer: 3, 4, 1, 2, 5</p>
+
+    <div class="alert mt-3">
+      <p>
+        On July 20, 1969, astronauts Neil Armstrong and Buzz Aldrin became the first humans to land on the moon as part
+        of NASA's Apollo 11 mission.
+        Their spacecraft, the Eagle, touched down on the lunar surface in an area called the Sea of Tranquility.
+        Neil Armstrong was the first to step onto the moon, famously saying, “That's one small step for man, one giant
+        leap for mankind.”
+        The astronauts collected moon rocks and conducted experiments for over two hours.
+        They returned safely to Earth, landing in the Pacific Ocean, where they were picked up by a waiting ship.
+      </p>
+    </div>
+
+    <div class="row gx-4 mt-4">
+      <div id="list1" class="col-md card p-0" ondrop="dropIt(event)" ondragover="allowDrop(event)">
+        <div class="card-header">Shuffled Paragraphs</div>
+        <div id="card1" class="card p-3 mt-2" draggable="true" ondragstart="dragStart(event)">
+          Neil Armstrong was the first to step onto the moon, famously saying, “That's one small step for man, one giant
+          leap for mankind.”
+        </div>
+        <div id="card2" class="card p-3 mt-2" draggable="true" ondragstart="dragStart(event)">
+          The astronauts collected moon rocks and conducted experiments for over two hours.
+        </div>
+        <div id="card3" class="card p-3 mt-2" draggable="true" ondragstart="dragStart(event)">
+          On July 20, 1969, astronauts Neil Armstrong and Buzz Aldrin became the first humans to land on the moon as
+          part of NASA's Apollo 11 mission.
+        </div>
+        <div id="card4" class="card p-3 mt-2" draggable="true" ondragstart="dragStart(event)">
+          Their spacecraft, the Eagle, touched down on the lunar surface in an area called the Sea of Tranquility.
+        </div>
+        <div id="card5" class="card p-3 mt-2" draggable="true" ondragstart="dragStart(event)">
+          They returned safely to Earth, landing in the Pacific Ocean, where they were picked up by a waiting ship.
+        </div>
+      </div>
+
+      <div id="list2" class="col-md card p-0" ondrop="dropIt(event)" ondragover="allowDrop(event)">
+        <div class="card-header">Re-order Paragraphs</div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <button class="btn btn-primary" onclick="checkOrder()">Check Answer</button>
+    </div>
+
+    <footer class="mt-5">
+      <p>Created by <strong>Sajan Singh Thakuri</strong> · Interactive Paragraph Orderer</p>
+    </footer>
+  </div>
+
+  <script src="Re-order-Paragraphs.js"></script>
+</body>
+
+</html>

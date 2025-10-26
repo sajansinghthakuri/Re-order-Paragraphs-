@@ -1,0 +1,207 @@
+# 🧾 Project Documentation
+
+## **Project Title:** Re-order Paragraphs — Apollo 11 Mission 🚀
+
+### **Author:**
+
+**Sajan Singh Thakuri**
+
+### **Description:**
+
+This interactive web application allows users to **reorder shuffled paragraphs** describing the **Apollo 11 Moon Landing Mission**.
+It uses **HTML5 drag-and-drop** functionality, styled with **Bootstrap 5**, and enhanced with a **custom JavaScript file (`Re-order-Paragraphs.js`)** for interactivity.
+
+The goal is to arrange the mission events in their **correct chronological order**.
+
+---
+
+## 🗂️ File Structure
+
+```
+project-folder/
+│
+├── index.html                # Main HTML document (structure and layout)
+├── style.css                 # Custom CSS styles
+├── Re-order-Paragraphs.js    # JavaScript logic for drag-and-drop and validation
+└── assets/                   # (Optional) Folder for images/icons if used locally
+```
+
+---
+
+## ⚙️ Technologies Used
+
+| Technology                          | Purpose                                                                     |
+| ----------------------------------- | --------------------------------------------------------------------------- |
+| **HTML5**                           | Defines the structure and semantic layout of the page.                      |
+| **CSS3 (Bootstrap 5 + Custom CSS)** | Provides styling, layout, and responsive design.                            |
+| **JavaScript (ES6)**                | Handles interactivity such as drag-and-drop behavior and answer validation. |
+| **Bootstrap CDN**                   | Adds responsive and pre-styled UI components.                               |
+
+---
+
+## 🧩 Code Explanation
+
+### **1. HTML Structure**
+
+#### **Head Section**
+
+```html
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Re-order Paragraphs</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+```
+
+* Defines metadata and responsive viewport settings.
+* Loads **Bootstrap** for styling and **style.css** for custom designs.
+
+---
+
+#### **Body Layout**
+
+##### **Main Container**
+
+```html
+<div class="container my-5">
+```
+
+* A Bootstrap container with vertical margins for spacing.
+* Contains all major elements of the page.
+
+---
+
+##### **Header**
+
+```html
+<h4>
+  Re-order Paragraphs — Apollo 11 Mission 🚀
+  <img src="..." class="rocket" alt="Rocket" />
+</h4>
+```
+
+* Displays the title and a rocket icon to make the interface engaging.
+
+---
+
+##### **Question & Answer Section**
+
+```html
+<p class="fw-bold text-primary">Question 1: Arrange the Apollo 11 mission events in correct order</p>
+<ol>...</ol>
+<p class="fw-bold text-success mt-3">Answer: 3, 4, 1, 2, 5</p>
+```
+
+* Lists the **paragraphs in shuffled order** as reference.
+* The **Answer section** shows the correct order for demonstration or testing.
+
+---
+
+##### **Preview of Correct Paragraph Order**
+
+```html
+<div class="alert mt-3">
+  <p>... combined text of all paragraphs in correct sequence ...</p>
+</div>
+```
+
+* Displays the final correctly ordered story as an **alert-style preview**.
+
+---
+
+##### **Drag-and-Drop Interface**
+
+```html
+<div class="row gx-4 mt-4">
+  <div id="list1" class="col-md card p-0" ondrop="dropIt(event)" ondragover="allowDrop(event)">
+    ...
+  </div>
+
+  <div id="list2" class="col-md card p-0" ondrop="dropIt(event)" ondragover="allowDrop(event)">
+    <div class="card-header">Re-order Paragraphs</div>
+  </div>
+</div>
+```
+
+* Two side-by-side **Bootstrap columns**:
+
+  * `list1`: Contains **Shuffled draggable paragraphs**.
+  * `list2`: The **drop area** where users reorder the paragraphs.
+* Each draggable item is wrapped in a `.card` with a `draggable="true"` attribute.
+
+Example draggable card:
+
+```html
+<div id="card1" class="card p-3 mt-2" draggable="true" ondragstart="dragStart(event)">
+  Neil Armstrong was the first to step onto the moon...
+</div>
+```
+
+---
+
+##### **Action Button**
+
+```html
+<button class="btn btn-primary" onclick="checkOrder()">Check Answer</button>
+```
+
+* When clicked, triggers the `checkOrder()` function from `Re-order-Paragraphs.js`
+* Validates whether the user’s order matches the correct one.
+
+---
+
+##### **Footer**
+
+```html
+<footer class="mt-5">
+  <p>Created by <strong>Sajan Singh Thakuri</strong> · Interactive Paragraph Orderer</p>
+</footer>
+```
+
+* Displays author credits and project purpose.
+
+---
+
+### **2. Linked JavaScript File**
+
+```html
+<script src="Re-order-Paragraphs.js"></script>
+```
+
+* Handles:
+
+  * Drag-and-drop mechanics (`dragStart()`, `allowDrop()`, `dropIt()`).
+  * Checking correctness (`checkOrder()`).
+  * Possibly showing a success or retry message.
+
+---
+
+## 🎯 Functional Flow
+
+1. **User sees five shuffled paragraphs.**
+2. **Drags and drops** them into the “Re-order Paragraphs” area (`list2`).
+3. Clicks **“Check Answer”** to validate order.
+4. **JavaScript compares** the user’s order with the correct sequence `[3, 4, 1, 2, 5]`.
+5. Displays feedback — either **“Correct Order!”** or **“Try Again.”**
+
+---
+
+## 🧠 Future Improvements
+
+* Add real-time feedback while dragging.
+* Save user progress using **localStorage**.
+* Allow **multiple questions or difficulty levels**.
+* Include a **reset** button to restart the ordering.
+
+---
+
+## 📜 License
+
+This project is free to use and modify for **educational and personal purposes**.
+© 2025 **Sajan Singh Thakuri**
+
+---
+
+Would you like me to include **inline comments** directly inside your HTML file (like `<!-- This div creates draggable items -->`) to make the code self-documenting? I can rewrite your code that way too.
